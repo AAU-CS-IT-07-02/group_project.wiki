@@ -65,14 +65,18 @@ git checkout -b <username>/<issue_number>/<milestone>_<goal>_<description of the
 
 ---
 
-### 2. Keep your branch up to date
+### 2. Keep your branch up to date(bring changes of main in your own branch)
 
-Use **rebase** to keep history linear:
+Use **merge**:
+
+**Be sure to not have un-tracked or uncommitted changes** 
 
 ```bash
+git checkout main
+git pull origin main
+
 git checkout <branch-name>
-git fetch origin
-git rebase origin/main
+git merge origin/main
 ```
 
 ---
@@ -165,11 +169,11 @@ git commit -m "[FIX]: fix the download of the user data"
 
 ---
 
-### 5. Sync with `main` (optional but recommended before pushing)
+### 5. Sync with `main` (**optional** but recommended before pushing)
 
 ```bash
 git fetch origin
-git rebase origin/main
+git main origin/main
 ```
 
 ---
@@ -215,8 +219,6 @@ git checkout -b toita86/12/M1_62.1-fix_dl_data
 # ... make changes ...
 git add -A
 git commit -m "[FIX]: fix the download of the user data"
-git fetch origin
-git rebase origin/main
 git push origin toita86/12/M1_62.1-fix_dl_data
 ```
 
