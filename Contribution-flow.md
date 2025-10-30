@@ -173,7 +173,7 @@ git commit -m "[FIX]: fix the download of the user data"
 
 ```bash
 git fetch origin
-git main origin/main
+git merge origin/main
 ```
 
 ---
