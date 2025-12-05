@@ -156,3 +156,24 @@ Note that we need to prepend optimizer__, feature_library__, or differentiation_
 [Section](https://pysindy.readthedocs.io/en/latest/examples/5_differentiation/example.html)
 - Differentiators in PySINDy
 
+
+
+
+
+
+ - How to easily set initial conditions? UPPAAL Test cases?
+ - Using probability SMC instead of classic or TiGa to avoid using the discretised version
+ - Find limits of safe region for model using probabilistic reachability
+ - One column or two column style? It would look too much like a paper
+
+
+- Focus only on the positives, torchdiffeq
+- Keep the report short
+- Push the failure attempts to the end of the report (rework methodology)
+- Highlight the novel ideas
+    - Connecting a high quality nn model to uppal
+    - Analysing the nn model with mechanistic interpretability through stochastic probability analysis (hypothesis testing + UPPAAL SMC). The point is that classic ODEs are analyzable and we want that type of insight into our black box model
+
+
+Thoughts:
+- When talking about training the model explain why it was not trained as a F(x) -> x+1, but rather as a rolling window. This is important because a model with the first approach tended to simply return the same value as the input and that would produce a high accurate model in theory as we have stiff dynamics and inertia.
