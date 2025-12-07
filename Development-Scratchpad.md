@@ -177,3 +177,8 @@ Note that we need to prepend optimizer__, feature_library__, or differentiation_
 
 Thoughts:
 - When talking about training the model explain why it was not trained as a F(x) -> x+1, but rather as a rolling window. This is important because a model with the first approach tended to simply return the same value as the input and that would produce a high accurate model in theory as we have stiff dynamics and inertia.
+
+
+More questions for Marco:
+- Given the research style, structure and writing style, we are striving not to be schematic and try to write everything in flow, much like a paper. Do you want or prefer a lot of sections and subsections for the sake of readability?
+- How formal should the writing style/tone be? As in it should sound like we are students, or a much more polished language
