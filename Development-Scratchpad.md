@@ -182,3 +182,4 @@ Thoughts:
 More questions for Marco:
 - Given the research style, structure and writing style, we are striving not to be schematic and try to write everything in flow, much like a paper. Do you want or prefer a lot of sections and subsections for the sake of readability?
 - How formal should the writing style/tone be? As in it should sound like we are students, or a much more polished language
+- Ask for permission for showing screenshots of Scheider Electric BMS web portal
